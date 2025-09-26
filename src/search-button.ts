@@ -1,5 +1,7 @@
 import { LitElement, html, css } from "lit";
+import { customElement } from "lit/decorators.js";
 
+@customElement("search-button")
 export class SearchButton extends LitElement {
   static styles = css`
     button {
@@ -30,4 +32,3 @@ export class SearchButton extends LitElement {
   }
 }
 
-customElements.define("search-button", SearchButton);
